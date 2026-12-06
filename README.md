@@ -1,10 +1,8 @@
-# Gaurav_Singh_Rawat
+# Certification and Professional experience
 
-Data-focused Software Engineer with 3 years of experience working on large-scale search infrastructure systems,
-specializing in data pipelines, automation, and analytics. Proficient in Python, SQL, and cloud platforms (AWS,
-GCP), with a strong track record of improving data quality, reducing manual effort, and building scalable
-monitoring solutions for high-volume datasets.
-
+CERTIFICATIONS
+AWS Certified Developer – Associate (Valid: Sept 2025 – Sept 2028) — https://www.credly.com/badges/620798a7-433d-448e-b11c-1c98643f969d/
+Google Cloud Digital Leader — https://www.credly.com/badges/1a01b1f1-d5a8-4a25-9938-46377b34ecd8/
 
 
 PROFESSIONAL EXPERIENCE
@@ -23,9 +21,6 @@ seamless maintenance of Google Search functionalities.
 • Collaborated with cross-functional teams to support and optimise large-scale distributed indexing
 pipelines.
 
-CERTIFICATIONS
-AWS Certified Developer – Associate (Valid: Sept 2025 – Sept 2028) — https://www.credly.com/badges/620798a7-433d-4
-48e-b11c-1c98643f969d/
-Google Cloud Digital Leader — https://www.credly.com/badges/1a01b1f1-d5a8-4a25-9938-46377b34ecd8/
+
 
 
