@@ -22,3 +22,10 @@ categorisation accuracy by ~25%.
 seamless maintenance of Google Search functionalities.
 • Collaborated with cross-functional teams to support and optimise large-scale distributed indexing
 pipelines.
+
+CERTIFICATIONS
+AWS Certified Developer – Associate (Valid: Sept 2025 – Sept 2028) — https://www.credly.com/badges/620798a7-433d-4
+48e-b11c-1c98643f969d/
+Google Cloud Digital Leader — https://www.credly.com/badges/1a01b1f1-d5a8-4a25-9938-46377b34ecd8/
+
+
